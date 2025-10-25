@@ -1,0 +1,13 @@
+{
+  "name": "sptrans-render-proxy",
+  "version": "1.0.0",
+  "description": "Proxy para API Olho Vivo no Render Web Service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "node-fetch": "^2.6.1"
+  }
+}
